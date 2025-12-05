@@ -1,0 +1,25 @@
+{
+  "pytania":[
+  {
+    "tresc": "Jakie jest największe zwierzę na Ziemi?",
+    "odpa": "Słoń afrykański",
+    "odpb": "Płetwal błękitny",
+    "odpc": "Rekin wieloryb",
+    "poprawna": 1
+  },
+  {
+    "tresc": "Prezydentem Polski był",
+    "odpa": "Jarosław Kaczyński",
+    "odpb": "Lecha Wałęsa",
+    "odpc": "Paweł Kozioł",
+    "poprawna": 1
+  },
+  {
+    "tresc": "W którym roku dla Polski wybuchła II wojna światowa?",
+    "odpa": "1938",
+    "odpb": "1940",
+    "odpc": "1939",
+    "poprawna": 2
+  }
+]
+}
